@@ -17,7 +17,7 @@ SHA-256：
 
 - `files/0_click_P_RTP.bin`：`58e3b13e4678226607ce058eb526f160ed45da0e4072c5b86efebced4e37a4e3`
 - `files/5_heavyClick_P_RTP.bin`：`554b8dfb291271401ddedab8f766e6a069edb1780eb65873d37d506c55957454`
-- 模块包 `taptic_os_v0.1.zip`：`1bc9f1384b8bfee535691bd262fb2eeb32012e3fba7fc14181689fd9097e2d71`
+- 模块包 `taptic_os_v0.1.zip`：`b4808e9e48c84a7b3320f45aa7bead428736038acd01af4858fec5bf2b653757`
 
 ## 安装
 

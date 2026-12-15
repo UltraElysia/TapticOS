@@ -2,5 +2,5 @@ id=taptic_os
 name=TapticOS Unified
 version=v0.1
 versionCode=1
-author=Eta / TapticOS
+author=UltraElysia
 description=TapticOS Unified v0.1：Effect0 P245 peak127 + Effect5 H3 peak127（仅覆盖 0_click/5_heavyClick 两个 RTP 文件；Effect7 保持原厂）。
